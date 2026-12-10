@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/design_default_color_secondary"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/tv_main_v_passwordHeader"
+        android:layout_width="183dp"
+        android:layout_height="32dp"
+        android:layout_marginStart="102dp"
+        android:layout_marginTop="29dp"
+        android:text="PASSWORD"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/et_main_v_email" />
+
+    <EditText
+        android:id="@+id/et_main_v_password"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="102dp"
+        android:layout_marginTop="2dp"
+        android:ems="10"
+        android:inputType="textEmailAddress"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_main_v_passwordHeader" />
+
+    <TextView
+        android:id="@+id/tv_main_v_title"
+        android:layout_width="383dp"
+        android:layout_height="127dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:fontFamily="@font/alfa_slab_one"
+        android:text="SHUT THE BOX"
+        android:textAlignment="center"
+        android:textAppearance="@style/TextAppearance.AppCompat.Large"
+        android:textSize="48sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_main_v_emailHeader"
+        android:layout_width="183dp"
+        android:layout_height="32dp"
+        android:layout_marginStart="102dp"
+        android:layout_marginTop="60dp"
+        android:text="EMAIL"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_main_v_title" />
+
+    <EditText
+        android:id="@+id/et_main_v_email"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="102dp"
+        android:layout_marginTop="2dp"
+        android:ems="10"
+        android:inputType="textEmailAddress"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_main_v_emailHeader" />
+
+    <Button
+        android:id="@+id/btn_main_v_signIn"
+        android:layout_width="155dp"
+        android:layout_height="61dp"
+        android:layout_marginStart="126dp"
+        android:layout_marginTop="18dp"
+        android:text="SIGN IN"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/et_main_v_password" />
+
+    <Button
+        android:id="@+id/btn_main_v_newUser"
+        android:layout_width="155dp"
+        android:layout_height="61dp"
+        android:layout_marginStart="128dp"
+        android:text="NEW USER"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btn_main_v_signIn" />
+
+    <Button
+        android:id="@+id/btn_main_v_highScores"
+        android:layout_width="155dp"
+        android:layout_height="61dp"
+        android:layout_marginStart="128dp"
+        android:text="HIGHSCORES"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btn_main_v_newUser" />
+
+    <TextView
+        android:id="@+id/tv_main_v_errorDisplay"
+        android:layout_width="318dp"
+        android:layout_height="67dp"
+        android:layout_marginStart="71dp"
+        android:layout_marginTop="23dp"
+        android:text="ERROR DISPLAY"
+        android:textSize="34sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btn_main_v_highScores" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
